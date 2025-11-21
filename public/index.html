@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter (Google Rates)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Currency Converter</h1>
+      <p>Made By Eric Owusu</p>
+    </header>
+
+    <section class="app-card">
+      <form id="convert-form">
+        <div class="field-group">
+          <label for="amount">Amount</label>
+          <input id="amount" name="amount" type="number" step="0.01" min="0" value="1" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="from-currency">From</label>
+            <select id="from-currency" name="from"></select>
+          </div>
+
+          <button type="button" id="swap-btn" class="swap-btn" title="Swap">⇄</button>
+
+          <div class="field-group">
+            <label for="to-currency">To</label>
+            <select id="to-currency" name="to"></select>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn">Convert</button>
+      </form>
+
+      <div id="result" class="result-box">
+        <p class="result-main">Enter an amount and choose currencies.</p>
+        <p class="result-sub" id="rate-info"></p>
+        <p class="result-sub" id="timestamp-info"></p>
+      </div>
+
+      <div class="status" id="status"></div>
+    </section>
+
+    <footer class="app-footer">
+      <small>© 2025 Eric Owusu. All rights reserved.</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

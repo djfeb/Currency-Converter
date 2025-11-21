@@ -1,0 +1,16 @@
+{
+  "name": "currency-converter",
+  "version": "1.0.0",
+  "description": "Currency converter scraper and Express web UI powered by live Google results.",
+  "main": "server.js",
+  "author": "Eric Owusu",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "puppeteer": "^22.0.0"
+  }
+}
